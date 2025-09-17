@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "framework": "nextjs",
+  "outputDirectory": ".next",
+  "functions": {
+    "src/app/(payload)/api/[...slug]/route.ts": {
+      "maxDuration": 60
+    },
+    "src/app/(payload)/api/graphql/route.ts": {
+      "maxDuration": 60
+    },
+    "src/app/(payload)/api/graphql-playground/route.ts": {
+      "maxDuration": 60
+    }
+  },
+  "env": {
+    "NODE_OPTIONS": "--no-deprecation"
+  },
+  "regions": ["fra1"]
+}
