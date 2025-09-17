@@ -7,7 +7,7 @@
   "scripts": {
     "_dev": "cross-env NODE_OPTIONS=--no-deprecation next dev",
     "build": "cross-env NODE_OPTIONS=--no-deprecation next build",
-    "dev": "cross-env NODE_OPTIONS=--no-deprecation && pnpm seed && next dev",
+    "dev": "cross-env NODE_OPTIONS=--no-deprecation && npm run seed && next dev",
     "generate:importmap": "cross-env NODE_OPTIONS=--no-deprecation payload generate:importmap",
     "generate:schema": "payload-graphql generate:schema",
     "generate:types": "payload generate:types",
@@ -33,7 +33,7 @@
     "sharp": "0.32.6"
   },
   "devDependencies": {
-    "@payloadcms/graphql": "latest",
+    "@payloadcms/graphql": "3.55.1",
     "@swc/core": "^1.6.13",
     "@types/react": "19.0.1",
     "@types/react-dom": "19.0.1",

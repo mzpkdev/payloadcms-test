@@ -12,7 +12,7 @@ To spin up this example locally, follow these steps:
 
 2. `cp .env.example .env` to copy the example environment variables
 
-3. `pnpm dev`, `yarn dev` or `npm run dev` to start the server
+3. `npm run dev` to start the server
    - Press `y` when prompted to seed the database
 4. `open http://localhost:3000` to access the home page
 5. `open http://localhost:3000/admin` to access the admin panel
